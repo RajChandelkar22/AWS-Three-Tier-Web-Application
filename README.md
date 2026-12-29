@@ -202,11 +202,3 @@ AWS | Linux | Cloud Computing | Python
 ---
 
 This project was developed as a hands-on learning project to demonstrate practical AWS cloud infrastructure and application deployment skills.
-
-## Deployment Status
-
-The application was successfully deployed and tested on Amazon EC2 behind an Application Load Balancer.
-
-The EC2 target passed its health checks, and both application endpoints were verified through the load balancer.
-
-AWS resources were terminated after testing to avoid ongoing infrastructure costs. This repository preserves the application source code and architecture documentation.
