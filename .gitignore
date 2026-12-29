@@ -1,0 +1,28 @@
+cat > .gitignore <<'EOF'
+# AWS credentials and secrets
+.aws/
+.env
+.env.*
+
+# SSH private keys
+*.pem
+*.ppk
+id_rsa
+id_ed25519
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS files
+.DS_Store
+EOF
